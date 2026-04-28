@@ -405,13 +405,9 @@ class ModernTodoApp:
     def bind_shortcuts(self):
         self.root.bind_all("<Control-Return>", lambda e: self.add_task())
         self.root.bind_all("<Control-d>", lambda e: self.delete_task())
-        self.root.bind_all("<Control-D>", lambda e: self.delete_task())
         self.root.bind_all("<Control-space>", lambda e: self.toggle_task())
-        self.root.bind_all("<Control-Space>", lambda e: self.toggle_task())
         self.root.bind_all("<Control-f>", lambda e: self.focus_input())
-        self.root.bind_all("<Control-F>", lambda e: self.focus_input())
         self.root.bind_all("<Control-n>", lambda e: self.focus_input())
-        self.root.bind_all("<Control-N>", lambda e: self.focus_input())
         self.root.bind_all("<Delete>", lambda e: self.delete_task())
         self.root.bind_all("<F2>", lambda e: self.start_edit())
         self.root.bind_all("<Escape>", lambda e: self.cancel_edit())
